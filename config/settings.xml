@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <application>
+    <name>SpinUp VM</name>
+    <version>1.0.0</version>
+    <author>SpinUp Development Team</author>
+  </application>
+
+  <paths>
+    <vm_storage>./vms</vm_storage>
+    <iso_downloads>./downloads</iso_downloads>
+    <logs>./logs</logs>
+    <cache>./cache</cache>
+  </paths>
+
+  <virtualization>
+    <backend>qemu-kvm</backend>
+    <enable_kvm>true</enable_kvm>
+    <cpu_acceleration>host</cpu_acceleration>
+    <network_backend>user</network_backend>
+  </virtualization>
+
+  <defaults>
+    <memory_mb>2048</memory_mb>
+    <storage_gb>20</storage_gb>
+    <cpu_cores>2</cpu_cores>
+    <display>gtk</display>
+  </defaults>
+
+  <limits>
+    <max_memory_mb>16384</max_memory_mb>
+    <max_storage_gb>500</max_storage_gb>
+    <max_cpu_cores>8</max_cpu_cores>
+    <max_concurrent_vms>5</max_concurrent_vms>
+  </limits>
+</config>

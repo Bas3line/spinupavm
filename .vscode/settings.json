@@ -1,0 +1,28 @@
+{
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    "cmake.configureOnOpen": true,
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+    "C_Cpp.default.intelliSenseMode": "linux-gcc-x64",
+    "C_Cpp.default.compilerPath": "/usr/bin/g++",
+    "C_Cpp.default.cppStandard": "c++20",
+    "C_Cpp.errorSquiggles": "enabled",
+    "files.associations": {
+        "*.h": "cpp",
+        "*.cpp": "cpp",
+        "*.hpp": "cpp",
+        "qobject": "cpp",
+        "qwidget": "cpp",
+        "qapplication": "cpp",
+        "qmainwindow": "cpp",
+        "qdialog": "cpp",
+        "qstring": "cpp",
+        "qstringlist": "cpp",
+        "qvector": "cpp",
+        "qlist": "cpp",
+        "qmap": "cpp",
+        "qhash": "cpp",
+        "qtimer": "cpp",
+        "qthread": "cpp",
+        "qmutex": "cpp"
+    }
+}

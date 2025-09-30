@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "distros": [
+    {
+      "id": "ubuntu-22.04-desktop",
+      "type": 0,
+      "name": "Ubuntu",
+      "version": "22.04.3 LTS (Desktop)",
+      "iso_url": "https://releases.ubuntu.com/22.04.3/ubuntu-22.04.3-desktop-amd64.iso",
+      "checksum": "a4acfda10b18da50e2ec50ccaf860d7f20b389df8765611142305c0e911d16fd",
+      "checksum_type": "sha256",
+      "min_ram_mb": 4096,
+      "min_storage_gb": 25,
+      "iso_size_mb": 4700,
+      "supports_cli_install": false,
+      "icon_path": ":/images/ubuntu.png",
+      "description": "Ubuntu Desktop - User-friendly Linux distribution with GNOME desktop",
+      "is_downloaded": false,
+      "local_iso_path": ""
+    },
+    {
+      "id": "ubuntu-22.04-server",
+      "type": 0,
+      "name": "Ubuntu Server",
+      "version": "22.04.3 LTS (Server)",
+      "iso_url": "https://releases.ubuntu.com/22.04.3/ubuntu-22.04.3-live-server-amd64.iso",
+      "checksum": "c396e956a9f52c418397867d1ea5c0cf1a99a49dcf648b086d2fb762330cc88d",
+      "checksum_type": "sha256",
+      "min_ram_mb": 1024,
+      "min_storage_gb": 10,
+      "iso_size_mb": 1450,
+      "supports_cli_install": true,
+      "icon_path": ":/images/ubuntu.png",
+      "description": "Ubuntu Server - Minimal server installation without GUI",
+      "is_downloaded": false,
+      "local_iso_path": ""
+    },
+    {
+      "id": "fedora-39-workstation",
+      "type": 1,
+      "name": "Fedora Workstation",
+      "version": "39",
+      "iso_url": "https://download.fedoraproject.org/pub/fedora/linux/releases/39/Workstation/x86_64/iso/Fedora-Workstation-Live-x86_64-39-1.5.iso",
+      "checksum": "3c2e75dd2cc4df3fe2b10dfa5c3a3b0b4b5c5b2be8c82a5a8b6c5a5b8c82a5a8",
+      "checksum_type": "sha256",
+      "min_ram_mb": 2048,
+      "min_storage_gb": 20,
+      "iso_size_mb": 2100,
+      "supports_cli_install": false,
+      "icon_path": ":/images/fedora.png",
+      "description": "Fedora Workstation - Cutting-edge Linux with GNOME desktop",
+      "is_downloaded": false,
+      "local_iso_path": ""
+    }
+  ]
+}
